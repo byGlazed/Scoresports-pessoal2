@@ -665,19 +665,6 @@
       "esporte": "futebol",
       "data": "2026-11-28",
       "times": [
-        "AHL",
-        "TAA"
-      ],
-      "canais": [
-        "Band"
-      ],
-      "conferido_em": "2026-11-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-11-28",
-      "times": [
         "PNE",
         "NOR"
       ],
@@ -3080,6 +3067,19 @@
       ],
       "canais": [
         "Xsports"
+      ],
+      "conferido_em": "2026-11-28",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Manchester City",
+        "Leeds United"
+      ],
+      "canais": [
+        "Disney+ Premium"
       ],
       "conferido_em": "2026-11-28",
       "fonte": "guia de TV"
