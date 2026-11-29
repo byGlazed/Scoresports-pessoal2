@@ -980,20 +980,6 @@
       "esporte": "nfl",
       "data": "2026-11-29",
       "times": [
-        "MIN",
-        "ATL"
-      ],
-      "canais": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-11-23",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nfl",
-      "data": "2026-11-29",
-      "times": [
         "SF",
         "SEA"
       ],
@@ -2384,19 +2370,6 @@
       "esporte": "nfl",
       "data": "2026-11-29",
       "times": [
-        "CIN",
-        "NO"
-      ],
-      "canais": [
-        "SporTV 2"
-      ],
-      "conferido_em": "2026-11-27",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nfl",
-      "data": "2026-11-29",
-      "times": [
         "ARI",
         "WSH"
       ],
@@ -3317,6 +3290,71 @@
       ],
       "canais": [
         "YouTube"
+      ],
+      "conferido_em": "2026-11-29",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Flamengo",
+        "Chapecoense"
+      ],
+      "canais": [
+        "Premiere"
+      ],
+      "conferido_em": "2026-11-29",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Grêmio",
+        "Mirassol"
+      ],
+      "canais": [
+        "Premiere"
+      ],
+      "conferido_em": "2026-11-29",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Palmeiras",
+        "Coritiba"
+      ],
+      "canais": [
+        "Premiere"
+      ],
+      "conferido_em": "2026-11-29",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Remo",
+        "Corinthians"
+      ],
+      "canais": [
+        "Premiere"
+      ],
+      "conferido_em": "2026-11-29",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-02",
+      "times": [
+        "Santos",
+        "Botafogo"
+      ],
+      "canais": [
+        "Premiere"
       ],
       "conferido_em": "2026-11-29",
       "fonte": "guia de TV"
