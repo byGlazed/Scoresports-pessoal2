@@ -1460,9 +1460,10 @@
         "Paris Saint-Germain"
       ],
       "canais": [
+        "Xsports",
         "CazéTV"
       ],
-      "conferido_em": "2026-11-28",
+      "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
     },
     {
@@ -1654,7 +1655,7 @@
       ],
       "canais": [
         "Globo",
-        "Premiere"
+        "Premiere 7"
       ],
       "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
@@ -1667,9 +1668,9 @@
         "Fluminense"
       ],
       "canais": [
-        "Premiere"
+        "Premiere 2"
       ],
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
     },
     {
@@ -1947,7 +1948,7 @@
       ],
       "canais": [
         "Globo",
-        "Premiere"
+        "Premiere 4"
       ],
       "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
@@ -1960,9 +1961,9 @@
         "Coritiba"
       ],
       "canais": [
-        "Premiere"
+        "Premiere 3"
       ],
-      "conferido_em": "2026-11-29",
+      "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
     },
     {
@@ -1974,7 +1975,7 @@
       ],
       "canais": [
         "Globo",
-        "Premiere"
+        "Premiere 6"
       ],
       "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
@@ -1988,7 +1989,7 @@
       ],
       "canais": [
         "Globo",
-        "Premiere",
+        "Premiere 5",
         "ge tv"
       ],
       "conferido_em": "2026-12-02",
@@ -2642,6 +2643,7 @@
         "ALF"
       ],
       "canais": [
+        "GOAT",
         "OneFootball",
         "YouTube"
       ],
@@ -2657,6 +2659,19 @@
       ],
       "canais": [
         "OneFootball"
+      ],
+      "conferido_em": "2026-12-02",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-04",
+      "times": [
+        "MTY",
+        "GDL"
+      ],
+      "canais": [
+        "YouTube"
       ],
       "conferido_em": "2026-12-02",
       "fonte": "guia de TV"
