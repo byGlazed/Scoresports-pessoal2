@@ -2037,11 +2037,12 @@
         "ALF"
       ],
       "canais": [
+        "SporTV 2",
         "GOAT",
         "OneFootball",
         "YouTube"
       ],
-      "conferido_em": "2026-12-02",
+      "conferido_em": "2026-12-03",
       "fonte": "guia de TV"
     },
     {
@@ -2395,6 +2396,33 @@
       ],
       "canais": [
         "OneFootball"
+      ],
+      "conferido_em": "2026-12-03",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "SOU",
+        "BUR"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-03",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-05",
+      "times": [
+        "Braga",
+        "Arouca"
+      ],
+      "canais": [
+        "Disney+ Premium"
       ],
       "conferido_em": "2026-12-03",
       "fonte": "guia de TV"
