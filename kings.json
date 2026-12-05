@@ -650,7 +650,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/xxs3QQtYKfs"
         },
         {
           "id": 2871,
@@ -676,7 +676,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/iXiLk1YWfS0"
         },
         {
           "id": 2873,
@@ -702,7 +702,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/3Lx0C3nijGE"
         },
         {
           "id": 2874,
@@ -728,7 +728,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/KmKibB-Lg94"
         },
         {
           "id": 2875,
@@ -754,7 +754,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/8U57ehvkclI"
         },
         {
           "id": 2890,
@@ -780,7 +780,7 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/uwXX3_SaXXM"
         },
         {
           "id": 2891,
@@ -809,7 +809,7 @@
             1,
             2
           ],
-          "video": null
+          "video": "https://youtu.be/4M_lpZN0M9U"
         },
         {
           "id": 2889,
@@ -835,49 +835,91 @@
             ]
           ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/-d2YyttRbe8"
         },
         {
           "id": 2893,
           "rodada": "Semi-Finals",
           "grupo": "Playoffs",
           "inicio": "2026-11-30T21:00:00.000Z",
-          "status": null,
-          "minuto": null,
+          "status": "ended",
+          "minuto": 44,
           "casa": "164",
           "fora": "50",
-          "placar": null,
-          "tempos": [],
+          "placar": [
+            8,
+            2
+          ],
+          "tempos": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
           "penaltis": null,
-          "video": null
+          "video": "https://youtu.be/SfrBrs1AgQA"
         },
         {
           "id": 2892,
           "rodada": "Semi-Finals",
           "grupo": "Playoffs",
           "inicio": "2026-11-30T22:00:00.000Z",
-          "status": null,
-          "minuto": null,
+          "status": "ended",
+          "minuto": 63,
           "casa": "162",
           "fora": "161",
-          "placar": null,
-          "tempos": [],
-          "penaltis": null,
-          "video": null
+          "placar": [
+            6,
+            6
+          ],
+          "tempos": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "penaltis": [
+            6,
+            7
+          ],
+          "video": "https://youtu.be/Jo03hfZCV3M"
         },
         {
           "id": 2894,
           "rodada": "Final",
           "grupo": "Playoffs",
           "inicio": "2026-12-01T00:00:00.000Z",
-          "status": null,
-          "minuto": null,
-          "casa": "58",
-          "fora": "219",
-          "placar": null,
-          "tempos": [],
-          "penaltis": null,
-          "video": null
+          "status": "ended",
+          "minuto": 41,
+          "casa": "164",
+          "fora": "161",
+          "placar": [
+            2,
+            2
+          ],
+          "tempos": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "penaltis": [
+            3,
+            1
+          ],
+          "video": "https://youtu.be/a-8xdxumo78"
         }
       ],
       "destaques": [
@@ -889,22 +931,22 @@
               "nome": "Lucas 'L7'",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/8df12a8f-2da2-4dda-a27e-a7e9b5f579a2/323585831.png",
               "time": "161",
-              "total": 13,
-              "jogos": 6
+              "total": 14,
+              "jogos": 8
             },
             {
               "nome": "Leleti Garcia",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/6787dbc2-03cf-4eac-ba78-140a451be856/112058223.png",
               "time": "50",
-              "total": 10,
-              "jogos": 5
+              "total": 11,
+              "jogos": 6
             },
             {
-              "nome": "Matheus 'Chaveirinho'",
-              "foto": "https://kingsleague-cdn.kama.football/account/production/player/27a98cb5-c75e-4af0-b18a-a32dfd3d8125/467148697.png",
-              "time": "160",
+              "nome": "João 'Choco'",
+              "foto": "https://kingsleague-cdn.kama.football/account/production/player/1f1d9a49-4042-4cf5-8eff-d649c9689298/685284463.png",
+              "time": "164",
               "total": 7,
-              "jogos": 6
+              "jogos": 8
             }
           ]
         },
@@ -917,21 +959,21 @@
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/220bb879-7140-4d7b-a870-0e284a586d8a/56820528.png",
               "time": "50",
               "total": 5,
-              "jogos": 6
+              "jogos": 7
+            },
+            {
+              "nome": "Cristhian 'Canhoto'",
+              "foto": "https://kingsleague-cdn.kama.football/account/production/player/a86f7252-4915-4c81-84d6-c921e13435b1/783747908.png",
+              "time": "161",
+              "total": 5,
+              "jogos": 5
             },
             {
               "nome": "Yan 'Coringa'",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/91afd4a8-a36c-4e04-a715-7efb690ef393/791842229.png",
               "time": "164",
               "total": 5,
-              "jogos": 6
-            },
-            {
-              "nome": "Cristhian 'Canhoto'",
-              "foto": "https://kingsleague-cdn.kama.football/account/production/player/a86f7252-4915-4c81-84d6-c921e13435b1/783747908.png",
-              "time": "161",
-              "total": 4,
-              "jogos": 3
+              "jogos": 8
             }
           ]
         },
@@ -940,6 +982,13 @@
           "nome": "Defesas",
           "lideres": [
             {
+              "nome": "Clebinho Silva",
+              "foto": "https://kingsleague-cdn.kama.football/account/production/player/cc327d38-3d28-4d98-876e-5564c64a93eb/876329434.png",
+              "time": "50",
+              "total": 63,
+              "jogos": 7
+            },
+            {
               "nome": "Marcos 'Bolivia'",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/aba41a19-155a-4160-ad93-3b3c21a54c84/438979329.png",
               "time": "167",
@@ -947,18 +996,11 @@
               "jogos": 6
             },
             {
-              "nome": "Clebinho Silva",
-              "foto": "https://kingsleague-cdn.kama.football/account/production/player/cc327d38-3d28-4d98-876e-5564c64a93eb/876329434.png",
-              "time": "50",
+              "nome": "LC Paredão",
+              "foto": "https://kingsleague-cdn.kama.football/account/production/player/f4860b40-5029-4d02-a270-9851c3b12362/939997522.png",
+              "time": "164",
               "total": 57,
-              "jogos": 6
-            },
-            {
-              "nome": "Esaú Assunção",
-              "foto": "https://kingsleague-cdn.kama.football/account/production/player/ca99c79b-a909-475e-bb92-2589c7f24595/754811713.png",
-              "time": "162",
-              "total": 46,
-              "jogos": 5
+              "jogos": 8
             }
           ]
         },
@@ -970,15 +1012,15 @@
               "nome": "Lucas 'L7'",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/8df12a8f-2da2-4dda-a27e-a7e9b5f579a2/323585831.png",
               "time": "161",
-              "total": 4,
-              "jogos": 6
+              "total": 5,
+              "jogos": 8
             },
             {
               "nome": "Leleti Garcia",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/6787dbc2-03cf-4eac-ba78-140a451be856/112058223.png",
               "time": "50",
-              "total": 3,
-              "jogos": 5
+              "total": 4,
+              "jogos": 6
             },
             {
               "nome": "Aleix Martí",
@@ -1004,15 +1046,15 @@
               "nome": "Lucas 'L7'",
               "foto": "https://kingsleague-cdn.kama.football/account/production/player/8df12a8f-2da2-4dda-a27e-a7e9b5f579a2/323585831.png",
               "time": "161",
-              "total": 25,
-              "jogos": 6
+              "total": 32,
+              "jogos": 8
             },
             {
-              "nome": "Welitim Gomes",
-              "foto": "https://kingsleague-cdn.kama.football/account/production/player/49a99ed1-1c74-4523-b673-815266024095/692538881.png",
-              "time": "167",
-              "total": 24,
-              "jogos": 6
+              "nome": "Lipão Pinheiro",
+              "foto": "https://kingsleague-cdn.kama.football/account/production/player/220bb879-7140-4d7b-a870-0e284a586d8a/56820528.png",
+              "time": "50",
+              "total": 29,
+              "jogos": 7
             }
           ]
         }
