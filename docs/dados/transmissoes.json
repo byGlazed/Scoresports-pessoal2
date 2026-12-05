@@ -2210,9 +2210,10 @@
         "FCM"
       ],
       "canais": [
-        "OneFootball"
+        "OneFootball",
+        "YouTube"
       ],
-      "conferido_em": "2026-12-03",
+      "conferido_em": "2026-12-04",
       "fonte": "guia de TV"
     },
     {
@@ -2668,6 +2669,19 @@
       "times": [
         "AJA",
         "UTR"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-04",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-07",
+      "times": [
+        "Alverca",
+        "Moreirense"
       ],
       "canais": [
         "Disney+ Premium"
