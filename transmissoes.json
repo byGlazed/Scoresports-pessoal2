@@ -2621,6 +2621,19 @@
       ],
       "conferido_em": "2026-12-06",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-07",
+      "times": [
+        "HIBS",
+        "RAN"
+      ],
+      "canais": [
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-06",
+      "fonte": "guia de TV"
     }
   ]
 }
