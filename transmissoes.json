@@ -380,106 +380,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "Bolonha",
-        "AS Roma"
-      ],
-      "canais": [
-        "ESPN",
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-04",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "SHU",
-        "WHU"
-      ],
-      "canais": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-11-28",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "GAL",
-        "CAY"
-      ],
-      "canais": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-11-28",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "Sporting CP",
-        "Maritimo"
-      ],
-      "canais": [
-        "ESPN 2",
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-04",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "Alavés",
-        "Espanyol"
-      ],
-      "canais": [
-        "CazéTV"
-      ],
-      "conferido_em": "2026-11-28",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "Bayern Munich",
-        "Paderborn"
-      ],
-      "canais": [
-        "SporTV",
-        "OneFootball",
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "Toulouse",
-        "Paris Saint-Germain"
-      ],
-      "canais": [
-        "Xsports",
-        "CazéTV"
-      ],
-      "conferido_em": "2026-12-02",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-05",
       "times": [
         "Chelsea",
@@ -1166,21 +1066,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "KHA",
-        "ITT"
-      ],
-      "canais": [
-        "BandSports",
-        "GOAT",
-        "OneFootball"
-      ],
-      "conferido_em": "2026-12-04",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-08",
       "times": [
         "Viking FK",
@@ -1317,22 +1202,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "AHL",
-        "ALF"
-      ],
-      "canais": [
-        "SporTV 2",
-        "GOAT",
-        "OneFootball",
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-07",
       "times": [
         "ABH",
@@ -1345,20 +1214,6 @@
       "fonte": "guia de TV"
     },
     {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "MTY",
-        "GDL"
-      ],
-      "canais": [
-        "SportyNet",
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
       "esporte": "nhl",
       "data": "2026-12-09",
       "times": [
@@ -1368,58 +1223,6 @@
       "canais": [
         "ESPN 2",
         "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "DSC",
-        "SGD"
-      ],
-      "canais": [
-        "OneFootball"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "COT",
-        "OSN"
-      ],
-      "canais": [
-        "OneFootball"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "TUN",
-        "RUS"
-      ],
-      "canais": [
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-03",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "UNI",
-        "SHO"
-      ],
-      "canais": [
-        "YouTube"
       ],
       "conferido_em": "2026-12-03",
       "fonte": "guia de TV"
@@ -1787,19 +1590,6 @@
       "canais": [
         "ESPN 4",
         "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-04",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-04",
-      "times": [
-        "NSR",
-        "QAD"
-      ],
-      "canais": [
-        "SporTV 2"
       ],
       "conferido_em": "2026-12-04",
       "fonte": "guia de TV"
@@ -2807,6 +2597,170 @@
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-07",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-14",
+      "times": [
+        "Hull City",
+        "Tottenham Hotspur"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nfl",
+      "data": "2026-12-14",
+      "times": [
+        "JAX",
+        "PIT"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-14",
+      "times": [
+        "Benfica",
+        "Braga"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-14",
+      "times": [
+        "ORL",
+        "PHI"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Slovan Bratislava",
+        "Shakhtar Donetsk"
+      ],
+      "canais": [
+        "Space",
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Liverpool",
+        "FC Porto"
+      ],
+      "canais": [
+        "TNT",
+        "HBO Max",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Lens",
+        "Bodo/Glimt"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Borussia Dortmund",
+        "Internazionale"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "VfB Stuttgart",
+        "Lille"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "PSV Eindhoven",
+        "Atlético de Madrid"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "LASK Linz",
+        "Fenerbahçe"
+      ],
+      "canais": [
+        "HBO Max"
+      ],
+      "conferido_em": "2026-12-08",
       "fonte": "guia de TV"
     }
   ]
