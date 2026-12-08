@@ -2762,6 +2762,74 @@
       ],
       "conferido_em": "2026-12-08",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-09",
+      "times": [
+        "Rayo Vallecano",
+        "Athletic Club"
+      ],
+      "canais": [
+        "CazéTV",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-11",
+      "times": [
+        "Elche",
+        "Sevilla FC"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-13",
+      "times": [
+        "Atlético de Madrid",
+        "Valencia"
+      ],
+      "canais": [
+        "CazéTV",
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-13",
+      "times": [
+        "Real Sociedad",
+        "Getafe"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-13",
+      "times": [
+        "Real Madrid",
+        "Osasuna"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-08",
+      "fonte": "guia de TV"
     }
   ]
 }
