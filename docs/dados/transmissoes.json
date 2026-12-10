@@ -1068,9 +1068,11 @@
       ],
       "canais": [
         "Globo",
-        "SporTV"
+        "SporTV",
+        "ge tv",
+        "CazéTV"
       ],
-      "conferido_em": "2026-12-06",
+      "conferido_em": "2026-12-09",
       "fonte": "guia de TV"
     },
     {
@@ -1364,9 +1366,10 @@
         "Toulouse"
       ],
       "canais": [
-        "CazéTV"
+        "CazéTV",
+        "YouTube"
       ],
-      "conferido_em": "2026-12-05",
+      "conferido_em": "2026-12-09",
       "fonte": "guia de TV"
     },
     {
@@ -1586,9 +1589,10 @@
         "Newcastle United"
       ],
       "canais": [
-        "Disney+ Premium"
+        "Disney+ Premium",
+        "YouTube"
       ],
-      "conferido_em": "2026-12-06",
+      "conferido_em": "2026-12-09",
       "fonte": "guia de TV"
     },
     {
@@ -2288,6 +2292,86 @@
       ],
       "canais": [
         "CazéTV"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-10",
+      "times": [
+        "Bayer Leverkusen",
+        "Besiktas"
+      ],
+      "canais": [
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-10",
+      "times": [
+        "CAZ",
+        "GDL"
+      ],
+      "canais": [
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-12",
+      "times": [
+        "Levante",
+        "Alavés"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-12",
+      "times": [
+        "Málaga",
+        "Barcelona"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-14",
+      "times": [
+        "Espanyol",
+        "Celta de Vigo"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-09",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-12",
+      "times": [
+        "WHU",
+        "BRC"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
       ],
       "conferido_em": "2026-12-09",
       "fonte": "guia de TV"
