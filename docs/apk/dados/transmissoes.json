@@ -1086,9 +1086,10 @@
       ],
       "canais": [
         "CazéTV",
+        "SportyNet",
         "YouTube"
       ],
-      "conferido_em": "2026-12-11",
+      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -1186,9 +1187,10 @@
       ],
       "canais": [
         "Disney+ Premium",
+        "SportyNet",
         "YouTube"
       ],
-      "conferido_em": "2026-12-11",
+      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -1446,9 +1448,10 @@
       ],
       "canais": [
         "ESPN",
+        "ESPN 4",
         "Disney+ Premium"
       ],
-      "conferido_em": "2026-12-09",
+      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -1906,9 +1909,10 @@
         "ETT"
       ],
       "canais": [
+        "SporTV",
         "GOAT"
       ],
-      "conferido_em": "2026-12-11",
+      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -2013,6 +2017,7 @@
         "Lázio"
       ],
       "canais": [
+        "ESPN",
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-12",
@@ -2026,6 +2031,7 @@
         "FEN"
       ],
       "canais": [
+        "ESPN 4",
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-12",
@@ -2037,6 +2043,158 @@
       "times": [
         "FAY",
         "NSR"
+      ],
+      "canais": [
+        "Xsports",
+        "GOAT"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-15",
+      "times": [
+        "ZAR",
+        "BAR"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-17",
+      "times": [
+        "AVI",
+        "RMA"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-18",
+      "times": [
+        "Lecce",
+        "Internazionale"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-16",
+      "times": [
+        "ARO",
+        "ATM"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-18",
+      "times": [
+        "WBA",
+        "SHU"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nfl",
+      "data": "2026-12-17",
+      "times": [
+        "LAC",
+        "SF"
+      ],
+      "canais": [
+        "SporTV"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-18",
+      "times": [
+        "Bayern Munich",
+        "Werder Bremen"
+      ],
+      "canais": [
+        "Xsports",
+        "SporTV",
+        "GOAT"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-13",
+      "times": [
+        "Vitória de Guimaraes",
+        "Alverca"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-13",
+      "times": [
+        "GDL",
+        "CAZ"
+      ],
+      "canais": [
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-17",
+      "times": [
+        "RIY",
+        "ITT"
+      ],
+      "canais": [
+        "GOAT"
+      ],
+      "conferido_em": "2026-12-12",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-17",
+      "times": [
+        "HIL",
+        "ABH"
       ],
       "canais": [
         "Xsports",

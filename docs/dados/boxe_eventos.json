@@ -262,6 +262,26 @@
           "resultado": null
         }
       ]
+    },
+    {
+      "id": "2027-02-06-garcia-lopez",
+      "data": "2027-02-06",
+      "inicio": null,
+      "nome": "Ryan Garcia x Teofimo Lopez",
+      "local": "MGM Grand Garden Arena, Paradise, Nevada, U.S.",
+      "canais": [],
+      "lutas": [
+        {
+          "lutadores": [
+            "Ryan Garcia",
+            "Teofimo Lopez"
+          ],
+          "categoria": "",
+          "titulo": "WBA (Super) and WBC welterweight titles",
+          "vencedor": null,
+          "resultado": null
+        }
+      ]
     }
   ]
 }
