@@ -380,104 +380,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "BOL",
-        "WXM"
-      ],
-      "canais": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-05",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "Udinese",
-        "Frosinone"
-      ],
-      "canais": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-05",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "AJ Auxerre",
-        "Toulouse"
-      ],
-      "canais": [
-        "CazéTV",
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-09",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "Académico de Viseu",
-        "Arouca"
-      ],
-      "canais": [
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-05",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "ALU",
-        "HAR"
-      ],
-      "canais": [
-        "OneFootball"
-      ],
-      "conferido_em": "2026-12-05",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "KHO",
-        "HIL"
-      ],
-      "canais": [
-        "Xsports",
-        "BandSports",
-        "GOAT"
-      ],
-      "conferido_em": "2026-12-11",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "ITT",
-        "AHL"
-      ],
-      "canais": [
-        "Xsports",
-        "BandSports",
-        "GOAT"
-      ],
-      "conferido_em": "2026-12-11",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-12",
       "times": [
         "STK",
@@ -1101,19 +1003,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "Elche",
-        "Sevilla FC"
-      ],
-      "canais": [
-        "CazéTV"
-      ],
-      "conferido_em": "2026-12-08",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-13",
       "times": [
         "Atlético de Madrid",
@@ -1397,32 +1286,6 @@
       ],
       "canais": [
         "SporTV 3"
-      ],
-      "conferido_em": "2026-12-11",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "FCM",
-        "FCN"
-      ],
-      "canais": [
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-11",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-11",
-      "times": [
-        "COR",
-        "AMED"
-      ],
-      "canais": [
-        "Disney+ Premium"
       ],
       "conferido_em": "2026-12-11",
       "fonte": "guia de TV"
@@ -2218,6 +2081,228 @@
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-14",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-21",
+      "times": [
+        "Chelsea",
+        "Aston Villa"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nfl",
+      "data": "2026-12-21",
+      "times": [
+        "KC",
+        "NE"
+      ],
+      "canais": [
+        "ESPN 2",
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-21",
+      "times": [
+        "TRAB",
+        "KOC"
+      ],
+      "canais": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nhl",
+      "data": "2026-12-21",
+      "times": [
+        "TOR",
+        "WSH"
+      ],
+      "canais": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-21",
+      "times": [
+        "Rio Ave",
+        "Benfica"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-21",
+      "times": [
+        "FC Famalicao",
+        "FC Porto"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-21",
+      "times": [
+        "CLE",
+        "NY"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-16",
+      "times": [
+        "MUN",
+        "BAR"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-16",
+      "times": [
+        "PSG",
+        "MSU"
+      ],
+      "canais": [
+        "Globo",
+        "SporTV",
+        "ge tv",
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Sunderland",
+        "Crystal Palace"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Rayo Vallecano",
+        "Málaga"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Celta de Vigo",
+        "Atlético de Madrid"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Alavés",
+        "Elche"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Getafe",
+        "Levante"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Deportivo La Coruña",
+        "Real Madrid"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-15",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-21",
+      "times": [
+        "RIY",
+        "HIL"
+      ],
+      "canais": [
+        "BandSports",
+        "GOAT"
+      ],
+      "conferido_em": "2026-12-15",
       "fonte": "guia de TV"
     }
   ]
