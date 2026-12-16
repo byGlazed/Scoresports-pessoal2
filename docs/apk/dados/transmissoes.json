@@ -1266,9 +1266,10 @@
         "ITT"
       ],
       "canais": [
+        "BandSports",
         "GOAT"
       ],
-      "conferido_em": "2026-12-12",
+      "conferido_em": "2026-12-16",
       "fonte": "guia de TV"
     },
     {
@@ -1407,9 +1408,10 @@
         "Hull City"
       ],
       "canais": [
+        "CazéTV",
         "Disney+ Premium"
       ],
-      "conferido_em": "2026-12-13",
+      "conferido_em": "2026-12-16",
       "fonte": "guia de TV"
     },
     {
@@ -1446,9 +1448,10 @@
         "Villareal"
       ],
       "canais": [
-        "CazéTV"
+        "CazéTV",
+        "YouTube"
       ],
-      "conferido_em": "2026-12-13",
+      "conferido_em": "2026-12-16",
       "fonte": "guia de TV"
     },
     {
@@ -1968,7 +1971,8 @@
         "ACP"
       ],
       "canais": [
-        "YouTube"
+        "YouTube",
+        "Uol Play"
       ],
       "conferido_em": "2026-12-16",
       "fonte": "guia de TV"
@@ -1996,6 +2000,76 @@
       "canais": [
         "Xsports",
         "GOAT",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-16",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nfl",
+      "data": "2026-12-20",
+      "times": [
+        "HOU",
+        "JAX"
+      ],
+      "canais": [
+        "SporTV 3"
+      ],
+      "conferido_em": "2026-12-16",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-17",
+      "times": [
+        "SLB",
+        "CDT"
+      ],
+      "canais": [
+        "Uol Play"
+      ],
+      "conferido_em": "2026-12-16",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-19",
+      "times": [
+        "Bayer Leverkusen",
+        "Eintracht Frankfurt"
+      ],
+      "canais": [
+        "SporTV",
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-16",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-19",
+      "times": [
+        "RB Leipzig",
+        "Borussia Dortmund"
+      ],
+      "canais": [
+        "Xsports",
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-16",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Freiburg",
+        "VfB Stuttgart"
+      ],
+      "canais": [
+        "SportyNet",
         "YouTube"
       ],
       "conferido_em": "2026-12-16",
