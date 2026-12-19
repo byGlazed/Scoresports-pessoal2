@@ -380,21 +380,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-15",
-      "times": [
-        "MNC",
-        "BRA"
-      ],
-      "canais": [
-        "ESPN",
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-12",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-16",
       "times": [
         "LIV",
@@ -467,20 +452,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-15",
-      "times": [
-        "AHL",
-        "ETT"
-      ],
-      "canais": [
-        "SporTV",
-        "GOAT"
-      ],
-      "conferido_em": "2026-12-12",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-16",
       "times": [
         "SHA",
@@ -490,20 +461,6 @@
         "GOAT"
       ],
       "conferido_em": "2026-12-11",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-15",
-      "times": [
-        "ZAM",
-        "BET"
-      ],
-      "canais": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -561,20 +518,6 @@
         "GOAT"
       ],
       "conferido_em": "2026-12-16",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-15",
-      "times": [
-        "ZAR",
-        "BAR"
-      ],
-      "canais": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-12",
       "fonte": "guia de TV"
     },
     {
@@ -853,9 +796,10 @@
       ],
       "canais": [
         "CazéTV",
+        "SportyNet",
         "YouTube"
       ],
-      "conferido_em": "2026-12-16",
+      "conferido_em": "2026-12-19",
       "fonte": "guia de TV"
     },
     {
@@ -1800,6 +1744,106 @@
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-18",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-25",
+      "times": [
+        "NY",
+        "SA"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-25",
+      "times": [
+        "BOS",
+        "MIA"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-25",
+      "times": [
+        "LAL",
+        "PHI"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2026-12-25",
+      "times": [
+        "MIN",
+        "OKC"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nfl",
+      "data": "2026-12-25",
+      "times": [
+        "SEA",
+        "LAR"
+      ],
+      "canais": [
+        "SporTV"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "Santa Clara",
+        "Vitória de Guimaraes"
+      ],
+      "canais": [
+        "Disney+ Premium",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-19",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-20",
+      "times": [
+        "ABE",
+        "CEL"
+      ],
+      "canais": [
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-19",
       "fonte": "guia de TV"
     }
   ]
