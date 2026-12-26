@@ -1158,6 +1158,33 @@
       ],
       "conferido_em": "2026-12-26",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "Newcastle United",
+        "Nottingham Forest"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "Crystal Palace",
+        "AFC Bournemouth"
+      ],
+      "canais": [
+        "Disney+ Premium",
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
     }
   ]
 }
