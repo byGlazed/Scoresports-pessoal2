@@ -379,63 +379,6 @@
       "fonte": "grade da ESPN/Disney+"
     },
     {
-      "esporte": "futebol",
-      "data": "2026-12-22",
-      "times": [
-        "Sporting CP",
-        "Estoril"
-      ],
-      "canais": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-16",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nhl",
-      "data": "2026-12-22",
-      "times": [
-        "MIN",
-        "LA"
-      ],
-      "canais": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-16",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nba",
-      "data": "2026-12-22",
-      "times": [
-        "LAC",
-        "DEN"
-      ],
-      "canais": [
-        "ESPN 4",
-        "Disney+ Premium",
-        "NBA League Pass"
-      ],
-      "conferido_em": "2026-12-16",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-22",
-      "times": [
-        "Braga",
-        "Académico de Viseu"
-      ],
-      "canais": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-16",
-      "fonte": "guia de TV"
-    },
-    {
       "esporte": "nfl",
       "data": "2026-12-24",
       "times": [
@@ -844,20 +787,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-22",
-      "times": [
-        "INT",
-        "LAZ"
-      ],
-      "canais": [
-        "SportyNet",
-        "YouTube"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-27",
       "times": [
         "Santa Clara",
@@ -1031,9 +960,10 @@
       ],
       "canais": [
         "ESPN 3",
+        "ESPN 4",
         "Disney+ Premium"
       ],
-      "conferido_em": "2026-12-23",
+      "conferido_em": "2026-12-26",
       "fonte": "guia de TV"
     },
     {
@@ -1147,6 +1077,86 @@
         "YouTube"
       ],
       "conferido_em": "2026-12-25",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-01",
+      "times": [
+        "NSR",
+        "HIL"
+      ],
+      "canais": [
+        "Band"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-01",
+      "times": [
+        "BUR",
+        "SHU"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-01",
+      "times": [
+        "Leeds United",
+        "Everton"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-29",
+      "times": [
+        "Hull City",
+        "Leeds United"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "RAN",
+        "DUN"
+      ],
+      "canais": [
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-26",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "Estoril",
+        "Alverca"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-26",
       "fonte": "guia de TV"
     }
   ]
