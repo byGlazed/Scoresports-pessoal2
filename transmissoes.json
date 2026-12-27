@@ -1185,6 +1185,251 @@
       ],
       "conferido_em": "2026-12-26",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Brighton & Hove Albion",
+        "Manchester United"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Liverpool",
+        "Conventry City"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "AFC Bournemouth",
+        "Aston Villa"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Sporting CP",
+        "Santa Clara"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Torino",
+        "Venezia"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2027-01-02",
+      "times": [
+        "DEN",
+        "NY"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2027-01-02",
+      "times": [
+        "CHI",
+        "LAL"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Brentford",
+        "Crystal Palace"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-28",
+      "times": [
+        "Gil Vicente",
+        "Arouca"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "Conventry City",
+        "Brentford"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Rayo Vallecano",
+        "Atlético de Madrid"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Levante",
+        "Valencia"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Real Sociedad",
+        "Osasuna"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Espanyol",
+        "Barcelona"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "AS Mônaco",
+        "Nice"
+      ],
+      "canais": [
+        "Xsports",
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Toulouse",
+        "Angers"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Lorient",
+        "AJ Auxerre"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Troyes",
+        "Stade Rennais"
+      ],
+      "canais": [
+        "CazéTV"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
     }
   ]
 }
