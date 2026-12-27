@@ -1430,6 +1430,19 @@
       ],
       "conferido_em": "2026-12-27",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2026-12-30",
+      "times": [
+        "Ipswich Town",
+        "Chelsea"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-27",
+      "fonte": "guia de TV"
     }
   ]
 }
