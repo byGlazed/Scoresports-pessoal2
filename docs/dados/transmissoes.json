@@ -1729,6 +1729,58 @@
       ],
       "conferido_em": "2026-12-30",
       "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Arsenal",
+        "Ipswich Town"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-30",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Sunderland",
+        "Hull City"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-30",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Nottingham Forest",
+        "Fulham"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2026-12-30",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-03",
+      "times": [
+        "RAN",
+        "CEL"
+      ],
+      "canais": [
+        "YouTube"
+      ],
+      "conferido_em": "2026-12-30",
+      "fonte": "guia de TV"
     }
   ]
 }
