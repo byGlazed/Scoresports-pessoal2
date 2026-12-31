@@ -6,7 +6,7 @@
       "temporada": "Kings Cup Brazil 2026/27",
       "inicio": "2026-10-14T00:00:00.000Z",
       "fim": "2026-12-29T00:00:00.000Z",
-      "encerrada": false,
+      "encerrada": true,
       "logo": "https://kingsleague-cdn.kama.football/account/production/competitionSeason/a69d2394-d635-472f-b392-19437d936b43/879487230.png",
       "times": {
         "49": {
