@@ -94,6 +94,11 @@
   ],
   "f1": [
     {
+      "temporada": "2026",
+      "campeao": "Kimi Antonelli",
+      "extra": "Construtores: Mercedes"
+    },
+    {
       "temporada": "2025",
       "campeao": "Lando Norris",
       "extra": "Construtores: McLaren"
@@ -121,6 +126,10 @@
   ],
   "futebol:bra.1": [
     {
+      "temporada": "2026",
+      "campeao": "Flamengo"
+    },
+    {
       "temporada": "2025",
       "campeao": "Flamengo"
     },
@@ -142,6 +151,11 @@
     }
   ],
   "futebol:bra.copa_do_brazil": [
+    {
+      "temporada": "2026",
+      "campeao": "Palmeiras",
+      "vice": "Grêmio"
+    },
     {
       "temporada": "2025",
       "campeao": "Corinthians",
@@ -166,6 +180,11 @@
   ],
   "futebol:conmebol.libertadores": [
     {
+      "temporada": "2026",
+      "campeao": "Palmeiras",
+      "vice": "Estudiantes de La Plata"
+    },
+    {
       "temporada": "2025",
       "campeao": "Flamengo",
       "vice": "Palmeiras"
@@ -188,6 +207,11 @@
     }
   ],
   "futebol:conmebol.sudamericana": [
+    {
+      "temporada": "2026",
+      "campeao": "Boca Juniors",
+      "vice": "Atlético-MG"
+    },
     {
       "temporada": "2025",
       "campeao": "Lanús",
@@ -390,6 +414,11 @@
   ],
   "futebol:usa.1": [
     {
+      "temporada": "2026",
+      "campeao": "Vancouver Whitecaps",
+      "vice": "New England Revolution"
+    },
+    {
       "temporada": "2025",
       "campeao": "Inter Miami",
       "vice": "Vancouver Whitecaps"
@@ -497,6 +526,10 @@
     }
   ],
   "futebol:bra.2": [
+    {
+      "temporada": "2026",
+      "campeao": "Novorizontino"
+    },
     {
       "temporada": "2025",
       "campeao": "Coritiba"

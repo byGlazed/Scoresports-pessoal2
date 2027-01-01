@@ -380,77 +380,6 @@
     },
     {
       "esporte": "futebol",
-      "data": "2026-12-28",
-      "times": [
-        "Maritimo",
-        "Braga"
-      ],
-      "canais": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-28",
-      "times": [
-        "FC Porto",
-        "C.D. Nacional"
-      ],
-      "canais": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nfl",
-      "data": "2026-12-28",
-      "times": [
-        "DET",
-        "NYG"
-      ],
-      "canais": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nhl",
-      "data": "2026-12-28",
-      "times": [
-        "MIN",
-        "VGK"
-      ],
-      "canais": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "nba",
-      "data": "2026-12-28",
-      "times": [
-        "BOS",
-        "CLE"
-      ],
-      "canais": [
-        "ESPN 4",
-        "Disney+ Premium",
-        "NBA League Pass"
-      ],
-      "conferido_em": "2026-12-22",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
       "data": "2026-12-29",
       "times": [
         "WXM",
@@ -824,19 +753,6 @@
       ],
       "canais": [
         "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "conferido_em": "2026-12-27",
-      "fonte": "guia de TV"
-    },
-    {
-      "esporte": "futebol",
-      "data": "2026-12-28",
-      "times": [
-        "Gil Vicente",
-        "Arouca"
-      ],
-      "canais": [
         "Disney+ Premium"
       ],
       "conferido_em": "2026-12-27",
@@ -1782,6 +1698,216 @@
         "SporTV"
       ],
       "conferido_em": "2026-12-31",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "Luverdense",
+        "Gurupi"
+      ],
+      "canais": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nba",
+      "data": "2027-01-07",
+      "times": [
+        "GS",
+        "NY"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "NBA League Pass"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "Napoli",
+        "Cagliari"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "nhl",
+      "data": "2027-01-07",
+      "times": [
+        "NYR",
+        "CHI"
+      ],
+      "canais": [
+        "ESPN 2",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "CAS",
+        "BET"
+      ],
+      "canais": [
+        "ESPN 3",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "RSG",
+        "BAR"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "Sobradinho",
+        "Anapolina"
+      ],
+      "canais": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "URT",
+        "Boavista"
+      ],
+      "canais": [
+        "SporTV"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Cagliari",
+        "Genoa"
+      ],
+      "canais": [
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Fiorentina",
+        "Lázio"
+      ],
+      "canais": [
+        "Disney+ Premium",
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "AS Roma",
+        "Frosinone"
+      ],
+      "canais": [
+        "CazéTV",
+        "Disney+ Premium"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-02",
+      "times": [
+        "Monza",
+        "AC Milan"
+      ],
+      "canais": [
+        "Disney+ Premium",
+        "SportyNet",
+        "YouTube"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-07",
+      "times": [
+        "FAT",
+        "NSR"
+      ],
+      "canais": [
+        "Xsports"
+      ],
+      "conferido_em": "2027-01-01",
+      "fonte": "guia de TV"
+    },
+    {
+      "esporte": "futebol",
+      "data": "2027-01-03",
+      "times": [
+        "Udinese",
+        "Atalanta"
+      ],
+      "canais": [
+        "Disney+ Premium",
+        "YouTube"
+      ],
+      "conferido_em": "2027-01-01",
       "fonte": "guia de TV"
     }
   ]
